@@ -1,0 +1,18 @@
+{
+  "pixelArt": false,
+  "rectangles": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 1920,
+      "h": 1080
+    }
+  ],
+  "borders": [],
+  "groups": [
+    {
+      "name": "werenoi",
+      "frames": [ 0 ]
+    }
+  ]
+}

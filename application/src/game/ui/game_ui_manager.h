@@ -1,0 +1,54 @@
+/*
+    Copyright (c) Arnaud BANNIER, Nicolas BODIN.
+    Licensed under the MIT License.
+    See LICENSE.md in the project root for license information.
+*/
+
+#pragma once
+
+#include "settings.h"
+
+typedef struct Scene Scene;
+typedef struct GameSettingsPage GameSettingsPage;
+typedef struct GameTitlePage GameTitlePage;
+typedef struct GameInGamePage GameInGamePage;
+typedef struct GameLevelPage GameLevelPage;
+typedef struct GameFinishPage GameFinishPage;
+typedef struct GameHUD GameHUD;
+
+typedef enum GameUIAction
+{
+    GAME_UI_ACTION_NONE = 0,
+    GAME_UI_ACTION_START,
+    GAME_UI_ACTION_OPEN_SETTINGS,
+    GAME_UI_ACTION_OPEN_LEVEL,
+    GAME_UI_ACTION_OPEN_FINISH,
+    GAME_UI_ACTION_OPEN_TITLE,
+    GAME_UI_ACTION_CHANGE_FULLSCREEN,
+    GAME_UI_ACTION_CHANGE_LEVEL_EASY,
+    GAME_UI_ACTION_APPLY_SETTINGS,
+    GAME_UI_ACTION_APPLY_LEVEL,
+    GAME_UI_ACTION_QUIT,
+    GAME_UI_ACTION_RESTART,
+    GAME_UI_ACTION_SOLUTION,
+    GAME_UI_ACTION_COUNT
+} GameUIAction;
+
+typedef struct GameUIManager
+{
+    Scene* m_scene;
+    UICanvas* m_canvas;
+    GameTitlePage* m_titlePage;
+    GameLevelPage* m_levelPage;
+    GameFinishPage* m_finishPage;
+    GameInGamePage* m_inGamePage;
+    GameSettingsPage* m_settingsPage;
+    GameUIAction m_nextAction;
+} GameUIManager;
+
+GameUIManager* GameUIManager_create(Scene* scene);
+void GameUIManager_destroy(GameUIManager* self);
+
+void GameUIManager_render(GameUIManager* self);
+void GameUIManager_update(GameUIManager* self, UIInput* input);
+

@@ -1,0 +1,195 @@
+{
+  "spritesheet_info": {
+    "image": "unnamed (1)-Picsart-BackgroundRemover.jpg",
+    "format": "RGBA8888",
+    "scale": 1
+  },
+  "pieces": [
+    {
+      "id": "red_virus",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "yellow_short",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.25,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "orange_triangle",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": -0.5,
+          "y": 1
+        },
+        {
+          "x": 0.5,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.3
+      }
+    },
+    {
+      "id": "pink_vertical",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "green_vertical",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.25
+      }
+    },
+    {
+      "id": "blue_bar",
+      "grid_offsets": [
+        {
+          "x": -1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "purple_elbow",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": -1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ],
+      "pivot_point": {
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "id": "lime_elbow",
+      "grid_offsets": [
+        {
+          "x": -0.5,
+          "y": -1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "gold_elbow",
+      "grid_offsets": [
+        {
+          "x": 0.5,
+          "y": -1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "white_barrier",
+      "grid_offsets": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "pivot_point": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  ]
+}
